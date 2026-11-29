@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071a3a">
+<meta name="description" content="الماسة لمكافحة آفات الصحة العامة - خدمات مكافحة الحشرات والقوارض في القاهرة والجيزة.">
+<title>الماسة لمكافحة آفات الصحة العامة</title>
+<style>
+:root{
+  --navy:#071a3a;
+  --navy2:#0d2b59;
+  --teal:#0e7c86;
+  --emerald:#1ea87a;
+  --gold:#d9ad45;
+  --cream:#f7f8fb;
+  --ink:#17243a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.8}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(7,26,58,.97);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 4px 20px rgba(0,0,0,.15)}
+nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:8px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700}
+.brand-logo{width:56px;height:56px;background:#fff;border-radius:14px;padding:4px;border:2px solid var(--gold);display:grid;place-items:center;flex-shrink:0}
+.brand span{line-height:1.35;font-size:18px}
+.brand small{display:block;color:#e5c36e;font-size:12px;font-weight:400}
+.links{display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
+.links a:hover{color:#f1cc72}
+.hero{background:radial-gradient(circle at 20% 20%, #123b7a 0%, #071a3a 70%);color:#fff;padding:68px 0;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,46px);line-height:1.35;margin:0 0 16px}
+.hero p{font-size:18px;color:#e8edf8;max-width:640px;margin:0 0 24px}
+.hero-card{background:#ffffff;border-radius:26px;padding:28px 24px;border:3px solid var(--gold);box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center;max-width:390px;margin:auto}
+.btn{display:inline-block;padding:13px 26px;border-radius:10px;font-weight:bold;margin:8px 6px 0 0;transition:.2s}
+.gold{background:var(--gold);color:#081a38}
+.gold:hover{background:#e6bd58}
+.outline{border:1.5px solid #e7c66e;color:#fff}
+.outline:hover{background:rgba(255,255,255,.1)}
+.section{padding:64px 0}
+.section h2{text-align:center;color:var(--navy);font-size:32px;margin:0 0 8px}
+.sub{text-align:center;color:#66738a;margin:0 0 34px;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;padding:26px;border-radius:16px;box-shadow:0 7px 25px rgba(18,40,74,.05);border:1px solid #e8edf4;transition:.2s;cursor:pointer}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card .ico{font-size:34px}
+.card h3{color:var(--navy);margin:10px 0 8px}
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.about-box{background:#f5f1e7;border-right:5px solid var(--gold);padding:26px;border-radius:14px}
+.about-box h3{color:var(--navy);margin:0 0 6px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:#fff;border-radius:16px;padding:26px;text-align:center;border:1px solid #e8edf4}
+.num{width:46px;height:46px;border-radius:50%;background:var(--navy);color:#f5cf70;display:grid;place-items:center;margin:0 auto 12px;font-weight:bold;font-size:18px}
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.contact-card{background:rgba(255,255,255,.07);padding:26px;border:1px solid rgba(255,255,255,.15);border-radius:16px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #d9e0ea;border-radius:9px;font:inherit;background:#fff;color:#17243a}
+button{border:0;cursor:pointer;font:inherit;width:100%}
+footer{background:#041126;color:#cbd4e4;text-align:center;padding:22px;font-size:14px}
+.float{position:fixed;bottom:20px;left:20px;background:#20b95b;color:#fff;padding:13px 20px;border-radius:40px;box-shadow:0 6px 22px rgba(0,0,0,.25);z-index:30;font-weight:bold}
+@media(max-width:780px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .hero{text-align:center;padding:46px 0}
+  .cards{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .links{gap:12px}
+}
+@media(max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .links{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 120 110" width="44" height="44">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0d4f8b"/>
+                <stop offset="100%" stop-color="#1ea87a"/>
+              </linearGradient>
+            </defs>
+            <polygon points="32,12 88,12 112,42 60,102 8,42" fill="url(#g1)"/>
+            <polygon points="32,12 60,42 8,42" fill="#ffffff" opacity="0.22"/>
+            <polygon points="88,12 112,42 60,42" fill="#ffffff" opacity="0.32"/>
+            <path d="M60 28 L84 38 V60 C84 75 60 88 60 88 C60 88 36 75 36 60 V38 Z" fill="#ffffff" stroke="#071a3a" stroke-width="4"/>
+            <ellipse cx="60" cy="58" rx="7" ry="12" fill="#071a3a"/>
+            <line x1="45" y1="44" x2="75" y2="74" stroke="#0e7c86" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <span>الماسة<small>لمكافحة آفات الصحة العامة</small></span>
+      </a>
+      <div class="links">
+        <a href="#home">الرئيسية</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#about">من نحن</a>
+        <a href="#contact">احجز الآن</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>حماية متكاملة… وبيئة خالية من الآفات</h1>
+        <p>الماسة لمكافحة آفات الصحة العامة. حلول احترافية لمكافحة الحشرات الزاحفة والطائرة والقوارض في القاهرة والجيزة، مع الاهتمام بسلامة المكان واتباع إجراءات العمل المناسبة.</p>
+        <a class="btn gold" href="https://wa.me/201117589026?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9">احجز عبر واتساب</a>
+        <a class="btn outline" href="tel:01117589026">اتصل بنا: 01117589026</a>
+      </div>
+
+      <div class="hero-card">
+        <svg viewBox="0 0 260 220" width="100%" style="max-width:290px;height:auto;display:block;margin:auto">
+          <defs>
+            <linearGradient id="diamondGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#0a3d7a"/>
+              <stop offset="55%" stop-color="#0f7c90"/>
+              <stop offset="100%" stop-color="#2bb673"/>
+            </linearGradient>
+          </defs>
+          <!-- الماسة -->
+          <polygon points="75,18 185,18 228,64 130,152 32,64" fill="url(#diamondGrad)"/>
+          <polygon points="75,18 130,64 32,64" fill="#ffffff" opacity="0.22"/>
+          <polygon points="185,18 228,64 130,64" fill="#ffffff" opacity="0.32"/>
+          <polygon points="75,18 185,18 130,64" fill="#ffffff" opacity="0.14"/>
+          <polyline points="32,64 228,64" stroke="#ffffff" stroke-width="2.5" opacity="0.6"/>
+          <!-- الدرع -->
+          <path d="M130 46 L172 62 V96 C172 118 130 136 130 136 C130 136 88 118 88 96 V62 Z" fill="#ffffff" stroke="#0a3d7a" stroke-width="5"/>
+          <!-- الحشرة -->
+          <ellipse cx="130" cy="94" rx="10" ry="16" fill="#0a3d7a"/>
+          <circle cx="130" cy="75" r="5.5" fill="#0a3d7a"/>
+          <path d="M127 71 Q120 60 114 58 M133 71 Q140 60 146 58" stroke="#0a3d7a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          <path d="M120 86 L110 80 M120 94 L108 94 M121 102 L111 110 M140 86 L150 80 M140 94 L152 94 M139 102 L149 110" stroke="#0a3d7a" stroke-width="2.4" stroke-linecap="round"/>
+          <!-- خط الحظر -->
+          <line x1="103" y1="67" x2="157" y2="121" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+          <line x1="103" y1="67" x2="157" y2="121" stroke="#0f7c90" stroke-width="5.5" stroke-linecap="round"/>
+          <!-- نجوم البريق -->
+          <path d="M206 12 L209 22 L219 25 L209 28 L206 38 L203 28 L193 25 L203 22 Z" fill="#e5b84b"/>
+          <path d="M52 14 L54 20 L60 22 L54 24 L52 30 L50 24 L44 22 L50 20 Z" fill="#0f7c90"/>
+          <!-- اسم الشركة -->
+          <text x="130" y="182" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="34" font-weight="bold" fill="url(#diamondGrad)">الماسة</text>
+          <text x="130" y="206" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="15" font-weight="bold" fill="#2d3a4b">لمكافحة آفات الصحة العامة</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <h2>خدماتنا</h2>
+      <p class="sub">اضغط على أي خدمة لاختيارها مباشرة في نموذج الحجز</p>
+      <div class="cards">
+        <div class="card" onclick="selectPest('بق الفراش')">
+          <div class="ico">🛏️</div>
+          <h3>مكافحة بق الفراش</h3>
+          <p>فحص أماكن الاختباء ومعالجة الإصابة وفق طبيعة المكان ودرجة الانتشار.</p>
+        </div>
+        <div class="card" onclick="selectPest('الصراصير')">
+          <div class="ico">🪳</div>
+          <h3>مكافحة الصراصير</h3>
+          <p>استهداف بؤر الإصابة ومناطق النشاط مع تقديم إرشادات ما بعد الخدمة.</p>
+        </div>
+        <div class="card" onclick="selectPest('النمل')">
+          <div class="ico">🐜</div>
+          <h3>مكافحة النمل</h3>
+          <p>تحديد مسارات النمل ومصادر ظهوره واختيار أسلوب المكافحة المناسب.</p>
+        </div>
+        <div class="card" onclick="selectPest('الحشرات الطائرة')">
+          <div class="ico">🦟</div>
+          <h3>الحشرات الطائرة</h3>
+          <p>حلول لمكافحة الذباب والناموس والحشرات الطائرة حسب الموقع.</p>
+        </div>
+        <div class="card" onclick="selectPest('القوارض')">
+          <div class="ico">🐀</div>
+          <h3>مكافحة القوارض</h3>
+          <p>متابعة مؤشرات النشاط واستخدام وسائل المكافحة الآمنة والمناسبة.</p>
+        </div>
+        <div class="card" onclick="selectPest('أخرى')">
+          <div class="ico">🏢</div>
+          <h3>خدمات المنشآت</h3>
+          <p>خدمات للمنازل والشركات والمخازن والمنشآت بمختلف أنواعها.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2 style="text-align:right">من نحن</h2>
+        <p><strong>الماسة لمكافحة آفات الصحة العامة</strong> تقدم خدمات مكافحة الآفات في القاهرة والجيزة، مع التركيز على فحص الموقع وتحديد نوع الآفة واختيار برنامج المكافحة الملائم.</p>
+        <p>هدفنا تقديم خدمة منظمة واهتمام بالتفاصيل وإرشادات واضحة للعميل قبل وبعد تنفيذ الخدمة.</p>
+      </div>
+      <div class="about-box">
+        <h3>مناطق الخدمة</h3>
+        <p>القاهرة والجيزة</p>
+        <h3 style="margin-top:16px">خدماتنا تشمل</h3>
+        <p>المنازل • الشركات • المحلات • المخازن • المنشآت</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>خطوات الخدمة</h2>
+      <p class="sub">من أول تواصلك معنا حتى تنفيذ الخدمة</p>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>تواصل معنا</h3>
+          <p>أرسل نوع الآفة وموقعك ووصفًا مختصرًا للمشكلة.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>تحديد الخدمة</h3>
+          <p>نراجع التفاصيل ونحدد الإجراء المناسب وموعد الزيارة.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>تنفيذ ومتابعة</h3>
+          <p>تنفيذ الخدمة وتوضيح إرشادات ما بعد المكافحة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <h2>احجز خدمتك الآن</h2>
+      <p class="sub" style="color:#d8e0ef">يسعدنا استقبال استفساراتكم وطلبات الحجز في القاهرة والجيزة</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>بيانات التواصل</h3>
+          <p>📞 الهاتف: <a href="tel:01117589026" dir="ltr">01117589026</a></p>
+          <p>💬 واتساب: <a href="https://wa.me/201117589026" dir="ltr">01117589026</a></p>
+          <p>📍 نطاق الخدمة: القاهرة والجيزة</p>
+          <a class="btn gold" href="https://wa.me/201117589026">راسلنا على واتساب</a>
+        </div>
+        <div class="contact-card">
+          <h3>طلب حجز</h3>
+          <form id="booking">
+            <input id="name" placeholder="الاسم" required>
+            <input id="phone" placeholder="رقم الهاتف" inputmode="tel" required>
+            <select id="pest" required>
+              <option value="">اختر نوع الآفة</option>
+              <option value="بق الفراش">بق الفراش</option>
+              <option value="الصراصير">الصراصير</option>
+              <option value="النمل">النمل</option>
+              <option value="الحشرات الطائرة">الحشرات الطائرة</option>
+              <option value="القوارض">القوارض</option>
+              <option value="أخرى">أخرى</option>
+            </select>
+            <input id="area" placeholder="المنطقة / العنوان" required>
+            <textarea id="details" rows="3" placeholder="تفاصيل إضافية (اختياري)"></textarea>
+            <button class="btn gold" type="submit">إرسال الطلب عبر واتساب</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> الماسة لمكافحة آفات الصحة العامة — جميع الحقوق محفوظة</footer>
+<a class="float" href="https://wa.me/201117589026" aria-label="واتساب">واتساب</a>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+function selectPest(pestName) {
+  const select = document.getElementById('pest');
+  select.value = pestName;
+  document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+}
+
+document.getElementById('booking').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const msg = `طلب حجز جديد - شركة الماسة%0Aالاسم: ${encodeURIComponent(v('name'))}%0Aالهاتف: ${encodeURIComponent(v('phone'))}%0Aنوع الآفة: ${encodeURIComponent(v('pest'))}%0Aالعنوان: ${encodeURIComponent(v('area'))}%0Aالتفاصيل: ${encodeURIComponent(v('details'))}`;
+  window.open('https://wa.me/201117589026?text=' + msg, '_blank');
+});
+</script>
+</body>
+</html>
